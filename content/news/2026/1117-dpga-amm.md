@@ -17,6 +17,7 @@ tags:
   - atproto
 people:
   - robin
+  - ivan
 atUri: 'at://did:plc:piwl4w3haqco46y37flufjcv/site.standard.document/3n3rebdxpah2c'
 bskyUri: 'at://did:plc:piwl4w3haqco46y37flufjcv/app.bsky.feed.post/3n3rebe7ofy2n'
 bskyCid: bafyreicctgm6w5k52npm2xz2uzzfsmnstwbrd5vhx7ygcouk4t7vrxmi4i
